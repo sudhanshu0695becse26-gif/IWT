@@ -1,0 +1,30 @@
+/* Basic styling */
+body {
+  font-family: Arial, sans-serif; background-color: #eaf2f8; text-align: center; margin: 0;
+      padding: 0;
+}
+/* Header styling */
+h1 { color: #1a5276; margin-top: 50px; }
+/* Before pseudo-element */
+h1::before { content: "★ "; color: orange; }
+/* After pseudo-element */
+h1::after { content: " ★"; color: orange; }
+/* Paragraph styling */
+p { color: #333; font-size: 18px; }
+/* Button styling */
+button {
+  background-color: #2874a6; color: white; border: none; padding: 12px 25px; font-size: 16px;
+      border-radius: 5px; cursor: pointer;
+}
+/* Hover pseudo-class */
+button:hover { background-color: #154360; }
+/* Active pseudo-class */
+button:active { background-color: green; }
+/* Link pseudo-class */
+a:hover { color: red; }
+/* Before and after for paragraph */
+p::before { content: "“"; color: #e67e22; font-size: 25px; }
+p::after { content: "”"; color: #e67e22; font-size: 25px; }
+/* Footer styling */
+footer { margin-top: 50px; padding: 15px; background-color: #1a5276; color: white; }
+footer::after { content: " ♥"; color: pink; }

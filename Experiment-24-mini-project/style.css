@@ -1,0 +1,10 @@
+.hero { background: linear-gradient(135deg, #b71c1c, #4a0d0d); color: #fff; padding: 90px 0; }
+.feature { transition: transform .3s; }
+.feature:hover { transform: translateY(-8px); }
+.nav-check { position: absolute; opacity: 0; }
+.nav-check:focus-visible + .navbar-toggler { outline: 3px solid orange; }
+@media (max-width: 767.98px) {
+  .nav-check:checked ~ .navbar-collapse { display: block; }
+}
+#ok { display: none; }
+#ok:target { display: block; }

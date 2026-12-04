@@ -1,0 +1,20 @@
+/* Element Selector */
+body { font-family: Arial, sans-serif; background-color: #f0f4f8; color: #333; }
+h1 { color: darkblue; text-align: center; }
+/* Class Selector */
+.profile {
+  background-color: white; width: 400px; margin: 30px auto; padding: 20px; border-radius: 10px;
+      text-align: center;
+}
+/* ID Selector */
+#student-name { color: green; font-size: 24px; }
+/* Attribute Selector */
+input[type="email"] { border: 2px solid blue; padding: 8px; }
+/* Combined Selector */
+.profile p { color: darkslategray; font-size: 16px; }
+/* Specificity Demonstration */
+p { color: red; }
+.highlight { color: orange; }
+#special { color: purple; }
+/* Inheritance Demonstration */
+.details { color: brown; font-size: 16px; }

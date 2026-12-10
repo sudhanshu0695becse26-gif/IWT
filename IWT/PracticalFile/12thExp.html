@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        /* ID Selector */
+        #student-name {
+            color: green;
+            font-size: 24px;
+        }
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+        /* Combined Selector */
+        .profile p {
+            color: darkslategray;
+            font-size: 16px;
+        }
+        /* Specificity Demonstration */
+        p {
+            color: red;
+        }
+        .highlight {
+            color: orange;
+        }
+        #special {
+            color: purple;
+        }
+        /* Inheritance Demonstration */
+        .details {
+            color: brown;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Profile</h1>
+    <div class="profile">
+        <h2 id="student-name">Sudhanshu Mudgil</h2>
+        <p>Course: CSE</p>
+        <p>Roll Number: 2610990695</p>
+        <p>College: ABC College</p>
+        <div class="details">
+            <p>Department: Computer Science</p>
+            <p>Year: First Year</p>
+        </div>
+        <p class="highlight">
+            This paragraph demonstrates class specificity.
+        </p>
+        <p id="special" class="highlight">
+            This paragraph demonstrates ID specificity.
+        </p>
+        <h3>Contact Information</h3>
+        <input type="email"value="sudhanshu@gmail.com" readonly>
+    </div>
+</body>
+</html>

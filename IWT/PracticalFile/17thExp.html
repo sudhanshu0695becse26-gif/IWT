@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Website</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6ff;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #24245c;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav h2 {
+            animation: slideDown 1s ease;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.4s;
+        }
+
+        nav a:hover {
+            color: #ffcc66;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(120deg, #667eea, #764ba2);
+            color: white;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* Animated Button */
+        .btn {
+            display: inline-block;
+            background: #ffcc66;
+            color: #24245c;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.4s, background 0.4s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.15) rotate(-3deg);
+        }
+
+        /* Image Section */
+        .image-section {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .image-section h2 {
+            margin-bottom: 25px;
+        }
+
+        .main-image {
+            width: 280px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #aaa;
+            animation: float 3s ease-in-out infinite;
+            transition: transform 0.5s;
+        }
+
+        .main-image:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        /* Cards Section */
+        .cards {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #ddd;
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 12px 25px #aaa;
+        }
+
+        .card h3 {
+            color: #764ba2;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        /* Animated Circle */
+        .circle {
+            width: 80px;
+            height: 80px;
+            background: #764ba2;
+            border-radius: 50%;
+            margin: 30px auto;
+            animation: rotate 3s linear infinite;
+        }
+
+        /* Footer */
+        footer {
+            background: #24245c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Keyframe Animations */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Creative Website</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#images">Images</a>
+            <a href="#services">Services</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to Creative World</h1>
+        <p>Explore beautiful CSS animations and effects!</p>
+        <a href="#services" class="btn">Explore More</a>
+    </section>
+
+    <!-- Image Section -->
+    <section class="image-section" id="images">
+        <h2>Animated Image</h2>
+
+        <img
+            class="main-image"
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+            alt="Beautiful nature landscape">
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards" id="services">
+        <h2>Our Features</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>CSS Transform</h3>
+                <p>Elements rotate, scale and move using CSS transforms.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS Transition</h3>
+                <p>Smooth effects appear when users hover over elements.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS Animation</h3>
+                <p>Keyframes create continuous and attractive animations.</p>
+            </div>
+
+        </div>
+
+        <!-- Rotating Circle -->
+        <div class="circle"></div>
+
+        <p>Enjoy the power of CSS animations!</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Creative Website | Designed Using HTML & CSS</p>
+    </footer>
+
+</body>
+</html>

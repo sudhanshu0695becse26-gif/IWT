@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Types 2</title>
+    <style>
+    ul li ul li{color:blue;} /* where ul is unordered list */
+    .container .special{
+        font-weight: bold;
+        color:blue;
+    }
+    .container p + ul{
+        color:rgb(236, 9, 9);
+    }
+    h2{text-align: center;}
+    p.a{word-spacing:30px;}
+
+    img{opacity:0.5;}
+    img:hover{opacity:2.0}
+    #grad1{
+        height: 100px;
+        background-color:orange; /*For browsers that do not support gradients */
+        /*background-image: linear-gradient(to bottom,red,yellow,green 90%,blue 40%);*/
+        background-image: linear-gradient(45deg,red 70px,red 54px,orange 150px,orange 100px,yellow 50px,yellow 20px);
+        /*background-image: linear-gradient(90deg,red,yellow 7%,green 9%); or circle in a1 before colors*/
+    }
+    #a1{
+        height: 600px; 
+        background-image: radial-gradient(closest-side at 70% 60%,violet,indigo,blue,green,yellow,orange,red);
+        background-image: conic-gradient(red,yellow,green,blue,violet);
+        background-image: conic-gradient(violet,indigo,blue,green,yellow,orange,red);
+        background-image: conic-gradient(red 0deg,red 90deg,yellow 90deg,yellow 180deg,green 180deg,green 270deg,blue 270deg);
+        /*background-image: repeating-conic-gradient(red 10%,yellow 200%);*/
+        border-radius: 50%;
+    }
+    </style>
+</head>
+<body>
+    <div id="a1">
+    <h1>Conic Gradient</h1>
+    <h2>Pie Chart</h2>
+    <h3><br><br><br><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; BLUE &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;RED</h3>
+    <br> <br>
+    <h2>Radial Gradient</h2> <br>
+    <h3> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;GREEN&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Yellow  </h3>
+    </div>
+    <div id="grad1">
+    <h1> Linear Gradient - Top to Bottom</h1>
+    <p>Rainbow VIBGYOR</p>
+    </div>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>
+            Item 3
+            <ul>
+                <li>Subitem 1</li>
+                <li>Subitem 2</li>
+            </ul>
+        </li>
+    </ul>
+    <div class="container">
+        <h1>Tittle</h1>
+        <p>Paragraph 1</p>
+        <p class="special">Paragraph 2</p>
+    </div>
+    <h2 style="background-color: rgb(224, 50, 151);">Typography, Linear Gradient</h2>
+    <h3>Image Transparency:</h3>
+    <p>Sudhanshu Mudgil</p>
+    <img src="https://imgs.search.brave.com/X7jgEsZpfg9960cW7EM3pp7tLgXZwKpHIb4KKmCgcTI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjIxMjIz/L3BuZ3RyZWUtY2xv/dWRzLXdpdGgtbmlj/ZS1uYXR1cmFsLWJs/dWUtc2t5LWJhY2tn/cm91bmQtaW1hZ2Vf/MTUwNTY4Mi5qcGc" alt="Sky" width="170 height=100">
+    <img src="https://imgs.search.brave.com/d1irWpl5CCFxsHajFX__CLhJ3WH-Giov6QKzclQTo6M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDYv/MjUwLzAzOS9zbWFs/bC9mbG93ZXJzLW5h/dHVyYWwtZm9yZXN0/LXBsYW50cy13aXRo/LWJlYXV0aWZ1bC1u/YXR1cmFsLXZpZXdz/LWZyZWUtcGhvdG8u/anBn" alt="Rainy" width="170 height=100">
+    <h1>CAT 2 Done</h1>
+    <form>
+    <label for="1name">Last name</label>
+    </form>
+</body>
+</html>

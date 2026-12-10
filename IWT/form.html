@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML FORM</title>
+</head>
+<body>
+    <h2> Student Details Form</h2>
+    <form>
+        First name: <input type="text" name="first_name" placeholder="Enter first name" size="30" maxlength="9" required/>
+        <br>
+        Last name: <input type="text" name="last_name" placeholder="Enter the last name" />
+        <br>
+        Password : <input type="password" name="password" disabled />
+        <br>
+        <input type="checkbox" name="C++" value="on"> C++
+        <br>
+        <input type="checkbox" name="C#" value="on"> C#
+        <br>
+        <input type="checkbox" name="Java" value="on"> Java
+        <br>
+        <b>Choose any one</b>
+        <br>
+        <input type="radio" name="subject" value="C++" checked> C++
+        <br>
+        <input type="radio" name="subject" value="JAVA"> JAVA
+        <br>
+        <input type="radio" name="subject" value="HTML"> HTML
+        <br><br>
+        <textarea rows="5" cols="50" name="description">
+            Enter description here..
+        </textarea>
+        <br>
+        <select name="dropdown">
+            <option value="C++" selected>C++</option>
+            <option value="JAVA" >JAVA</option>
+            <option value="HTML">HTML</option>
+        </select>
+        <br><br>
+        Mobile Number: <input type="tel"/>
+        <br><br>
+        <input type="file" name="fileupload">
+        <br>
+        DOB: <input type="date" id="birthday" name="birthday">
+        <br>
+        <input type="submit" name="submit" value="Submit"/>
+        <input type="reset" name="reset" value="Reset"/>
+        <input type="button" name="ok" value="OK"/>
+        <br>
+        <b>Dated : </b> <input type="date" />
+        <br>
+        <input type="image" name="imagebutton" src="test1.png"/>
+        <br><br>
+        <h1><mark>.........................................................Thank You..............................................................</mark></h1>
+       </form>
+</body>
+</html>

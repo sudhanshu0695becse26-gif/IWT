@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            display: flex;
+            height: 100px;
+            justify-content: center;
+            align-items: center;
+            background-color: #222;
+        }
+        .cube{
+            position: center;
+            width: 150px;
+            height: 150px;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+            align-items:center;
+            
+        }
+       .face{
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: rgba(255,255,255,0.8);
+            border: 2px solid #fff;
+            text-align: center;
+            line-height: 150px;
+            font-size: 40px;
+            color: #fff;
+        }
+        @keyframes rotate{
+            0%{transform: rotateX(0deg) rotateY(0deg);}
+            25%{transform: rotateX(360deg) rotateY(360deg);}
+            50%{transform: rotateX(360deg) rotateY(360deg);}
+            75%{transform: rotateX(360deg) rotateY(360deg);}
+            100%{transform: rotateX(360deg) rotateY(360deg);}
+        }
+        .font{transform: translateZ(75px);background-color: red;}
+        .back{transform: rotateY(180deg) translateZ(75px);background-color: blue;}
+        .right{transform: rotateY(90deg) translateZ(75px);background-color: green;}
+        .left{transform: rotateY(-90deg) translateZ(75px);background-color: yellow;}
+        .top{transform: rotateX(90deg) translateZ(75px);background-color: purple;}
+        .bottom{transform: rotateX(-90deg) translateZ(75px);background-color: orange;}
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div class="face font">1</div>
+        <div class="face back">2</div>
+        <div class="face right">3</div>
+        <div class="face left">4</div>
+        <div class="face top">5</div>
+        <div class="face bottom">6</div>
+    </div>
+</body>
+</html>

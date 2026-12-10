@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selector</title>
+    <style>
+        h1 {color: lightgreen;}
+        p {color:blue;}
+        .g11 {color:red; background-color:grey;}
+        a:link {background-color:yellow;}
+        a:visited {color:rgb(242, 42, 15);}
+        a:active {color:deeppink;}
+        .parent p {color:rgb(211, 5, 194); background-color: aqua;}
+        div p{color:green;}
+    </style>
+</head>
+<body>
+    <h1>Never tell a lie</h1>
+    <p>This is a simple paragraph.</p>
+    <p class="g11">This is another paragraph.</p>
+    <a href="https://www.chitkara.edu.in/" >Welcome to Chitkara University</a> <br>
+    <!-- universal selector lowest, element selector, class/attribute/pseudo-class selector, id selector, link styleselector. visited selector, active selector
+    inline selector highest. combinator,parent selector, desendant selector A B.-->
+    <div class="parent"> <p>Child paragraph</p></div>
+    <div>
+        <section>
+            <p>Where div is parent and section is div ka child and p is section ka child</p>
+        </section>
+    </div>
+    <!--sibling selector, adjacent sibling selector, general sibling selector-->
+    <div>
+        <section>
+            <p>Paragraph inside section inside div</p>
+        </section>
+        <!--Child Selector-->
+    </div>
+    <div>
+        <p>Direct Child Paragraph</p>
+        <section>
+            <p>Nested Paragraph</p>
+        </section>
+    </div>
+</body>
+</html>                                                 

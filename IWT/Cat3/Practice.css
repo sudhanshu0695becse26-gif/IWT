@@ -1,0 +1,48 @@
+/* h1{
+    border-top-style: dotted;
+    border-bottom-style: dotted;
+    border-left-style: double;
+    border-left-width: 10px;
+    border-left-color:chartreuse;
+    
+
+}
+
+p{
+    border-style: solid;
+    border-color: gold;
+    border-width: 5px;
+    border-radius: 10px;
+    padding:20px;
+    margin: 100px;
+    } */
+   
+/* body{
+    background: linear-gradient(to right,skyblue,lightpink,lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+} */
+
+h1{
+    /* background: linear-gradient(to right,skyblue,lightpink,lightgreen,white);
+    background-repeat: no-repeat;
+    background-attachment: fixed; */
+    text-shadow: 0px 0px 5px yellow,;
+}
+p{
+    background: linear-gradient(to left,skyblue,lightpink,lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+a:link{
+    color:chartreuse;
+}
+a:visited{
+    color:gray;
+}
+a:hover{
+    color:tomato;
+}
+a:active{
+    color:yellow;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: yellow;
+            width: 300px;
+            border: 15px solid red;
+            padding: 50px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2> Text input field</h2>
+    <form>
+        <label for="fname">First Name:</label>  
+        <input type="text" id="fname" name="fname" value="CHITKARA"><br>
+        <label for="1name">Last name:</label>
+        <input type="text" id="lname" name="lname" value="UNIVERSITY"><br>
+        <p>Note that the form itself it not visible</p>
+        <p>Also note that default width of text input fields in 20 char</p>
+        <div>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday"><br><br>
+            <input type="Submit" value="Submit">
+        </fieldset>
+        </div>
+    </form>
+</body>
+</html>

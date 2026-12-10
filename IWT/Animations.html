@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .body{
+            margin:0;
+            background-color: #f2f2f2;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            width:300px;
+            height: 300px;
+            position: relative;
+        }
+        .ball{
+            width: 50px;
+            height: 30px;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;left: 125px;
+            animation: bounce 1s infinite ease-in-out;
+        }
+        @keyframes bounce{
+            0% {
+                top:0;
+            }
+            50%{
+                top: 200px;
+            }
+            100%{
+                top: 0;
+            }
+        }
+        /* .box{
+            transition-property: color,background color,
+            color:#00000000 ;
+            background-color: #bced91;
+            width: 4em;
+            transition-duration :2s;
+            transition-timing-function:ease-in;
+            transition-delay: 3s;
+            height:100vh;
+
+        }
+        .box :hover{
+            color:#ffffff;
+            background-color: #4f94e4;
+            width:6em;
+        } */
+         .container{
+            perspective: 500px;
+            margin:50px;
+         }
+        .box{
+           width: 150px;
+           height: 100px;
+           background-color: teal;
+           color: white;
+           display:flex;
+           align-items: center;
+           justify-content: center;
+           transition: transform 1s;
+         }
+         .box:hover{
+            transform: rotate Y(45deg);
+         }
+    </style>
+</head>
+<body>
+    <!-- <div class="box" >Chitkara University</div> -->
+    <div class="container">
+        <div class="ball" style="background-color: red; animation-delay: 2s;"></div>
+        <div class="ball" style="background-color: green; animation-delay: 10s;"></div>
+    </div>
+</body>
+</html>

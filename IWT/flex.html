@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+    .container {
+        display: flex;
+        background-color:rgb(57, 109, 230);
+        flex-direction:row;
+        flex-wrap: wrap;
+    }
+    .box {
+        background-color:rgb(202, 17, 72);
+        color: white;
+        padding:20px;
+        margin:10px;
+    }
+    .flex-container {
+        display:flex;
+        flex-flow: row wrap;
+        background-color: rgb(10, 215, 51);
+        justify-content: center;
+        align-items: center;
+        height:200px;
+        align-content: space-between;
+    }
+    @media (max-width: 600px){
+        .container {
+            flex-direction: column;
+        }
+    }
+    @media (max-width: 800px){
+        .flex-container {
+            flex-direction: column;
+        }
+    }
+    </style>
+</head>
+<body>
+    HTML
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+     <br>
+    <div class="flex-container">
+        <div class="box" style="order: 3">1 </div>
+        <div class="box" style="order: 2">2</div>
+        <div class="box" style="order: 4">3</div>
+        <div class="box" style="order: 1">4</div>
+        <div class="box" style="flex-grow: 1">5</div>
+        <div class="box" style="flex-grow: 8">6</div>
+        <div class="box" style="flex-shrink: 5">8</div>  
+    </div>
+</body>
+</html>
